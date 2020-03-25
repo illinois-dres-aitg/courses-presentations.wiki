@@ -9,3 +9,6 @@
   * Illinois Media Space
   * Others
 
+## Videos
+* Identified a common storage location
+* 
