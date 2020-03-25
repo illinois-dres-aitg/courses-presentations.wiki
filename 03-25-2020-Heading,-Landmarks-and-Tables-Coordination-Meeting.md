@@ -15,7 +15,7 @@
 
 ## Video options for delivery
 * ClassTranscribe
-  * Authentication through university Illinois credentials
+  * Authentication through Google
   * Only students can see them
 * Illinois Media space
   * What are the other options for visibility and security
