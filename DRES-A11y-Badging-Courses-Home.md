@@ -1,5 +1,5 @@
 ## Headings, Landmarks and Tables Course
-[Coordination Meetings](dres-a11y-badging-headings-landmarks-tables-coordination-meetings)
+[Coordination Meetings](https://github.com/illinois-dres-aitg/courses-presentations/wiki/DRES-A11y-Badging-Cource:-Headings-landmarks-tables-coordination-meetings)
 
 ### Course Lectures
 
