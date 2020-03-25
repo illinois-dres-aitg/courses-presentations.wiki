@@ -3,7 +3,7 @@
 
 ### Course Lectures
 
-### Course Videos
+### User Experience Course Videos
 
 #### User experience of using Landmarks and Headings Videoes
 
