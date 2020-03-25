@@ -15,12 +15,19 @@
 
 ## Video options for delivery
 * ClassTranscribe
-  * Authentication through Google
+  * Authentication through Google not sure how it relates to university authetication
   * Only students can see them
 * Illinois Media space
   * What are the other options for visibility and security
   * Initially only available for people with Illinois credentials
  
+## To dos
+* JG: Review windows/nvda video for landmarks/heading
+* YS: Setup Jon as instructor in Class Transcribe and help him know what authentication he needs to use
+* YS: Move videos and transcripts to Illinois Media Space, make Jon and Christy blew co-owners
+* YS: Update tables in coordination page
 
 
-  * 
+
+
+  
