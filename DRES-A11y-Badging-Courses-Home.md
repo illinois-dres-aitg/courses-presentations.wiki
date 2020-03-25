@@ -5,6 +5,12 @@
 
 ### Course Videos
 
+| Video   |     OS/Screen Reader      |  Link |  Status |
+|----------|:-------------:|------:|
+| User experience of using Landmarks and Headings |  Windows 10/Jaws |  |  |
+| User experience of using Landmarks and Headings |  Windows 10/NVDA   |    |  |
+| User experience of using Landmarks and Headings |  OSX/VoiceOver |     |  |
+
 
 
 
