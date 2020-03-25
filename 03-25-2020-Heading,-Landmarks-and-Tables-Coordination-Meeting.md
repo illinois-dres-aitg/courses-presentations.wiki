@@ -27,6 +27,7 @@
 * YS: Move videos and transcripts to Illinois Media Space, make Jon and Christy blew co-owners
 * YS: Find out if WebVTT files work on Illinois Media Space
 * YS: Update tables in coordination page
+* YS: Move video files to shared box.com folder
 
 
 
