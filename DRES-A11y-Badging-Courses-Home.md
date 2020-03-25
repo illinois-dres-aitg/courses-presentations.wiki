@@ -7,19 +7,19 @@
 
 #### User experience of using Landmarks and Headings Videoes
 
-|     OS/Screen Reader      |  Link |  Captions | Reviewed |  
-|---------------------------|-------|-----------|----------|
-|  Windows 10/Jaws          |       | CT        |          |
-|  Windows 10/NVDA          |       | CT        |          |
-|  OSX/VoiceOver            |       | CT        |          |
+|     OS/Screen Reader      | Status |  Link |  Captions | Reviewed |  
+|---------------------------|--------|-------|-----------|----------|
+|  Windows 10/Jaws          | Done   | CT        |          |
+|  Windows 10/NVDA          | Done   | CT        |          |
+|  OSX/VoiceOver            | Done   | CT        |          |
 
 #### User experience of using Tables
 
-|     OS/Screen Reader      |  Link |  Captions | Reviewed |  
-|---------------------------|-------|-----------|----------|
-|  Windows 10/Jaws          |       | CT        |          |
-|  Windows 10/NVDA          |       | CT        |          |
-|  OSX/VoiceOver            |       | CT        |          |
+|     OS/Screen Reader      | Status | Link |  Captions | Reviewed |  
+|---------------------------|--------|-------|-----------|----------|
+|  Windows 10/Jaws          | Not started      |           |          |
+|  Windows 10/NVDA          | Not started      |           |          |
+|  OSX/VoiceOver            | Not started      |           |          |
 
 
 
