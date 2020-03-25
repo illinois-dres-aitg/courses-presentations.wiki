@@ -5,7 +5,7 @@
 
 ### User Experience Course Videos
 
-#### User experience of using Landmarks and Headings Videos
+#### Screen Reader User experience of using Landmarks and Headings Videos
 
 |     OS/Screen Reader      | Status |  Link |  Captions   | Reviewed |  
 |---------------------------|--------|-------|-------------|----------|
