@@ -1,4 +1,4 @@
-## Coordination Meetings
-* Headings, Landmarks and Tables course meetings
+## Headings, Landmarks and Tables Course
+[Coordination Meetings](dres-a11y-badging-headings-landmarks-tables-coordination-meetings)
 
 
