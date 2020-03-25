@@ -25,6 +25,7 @@
 * JG: Review windows/nvda video for landmarks/heading
 * YS: Setup Jon as instructor in Class Transcribe and help him know what authentication he needs to use
 * YS: Move videos and transcripts to Illinois Media Space, make Jon and Christy blew co-owners
+* YS: Find out if WebVTT files work on Illinois Media Space
 * YS: Update tables in coordination page
 
 
