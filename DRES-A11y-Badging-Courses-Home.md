@@ -7,11 +7,11 @@
 
 #### User experience of using Landmarks and Headings Videoes
 
-|     OS/Screen Reader      | Status |  Link |  Captions | Reviewed |  
-|---------------------------|--------|-------|-----------|----------|
-|  Windows 10/Jaws          | Done   | ClassTrans        |   Yes       |
-|  Windows 10/NVDA          | Done   | ClassTrans        |          |
-|  OSX/VoiceOver            | Done   | ClassTrans        |  Yes      |
+|     OS/Screen Reader      | Status |  Link |  Captions   | Reviewed |  
+|---------------------------|--------|-------|-------------|----------|
+|  Windows 10/Jaws          | Done   |       | ClassTrans  |   Yes    |
+|  Windows 10/NVDA          | Done   |       | ClassTrans  |          |
+|  OSX/VoiceOver            | Done   |       | ClassTrans  |  Yes     |
 
 #### User experience of using Tables
 
