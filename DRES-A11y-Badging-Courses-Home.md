@@ -9,9 +9,9 @@
 
 |     OS/Screen Reader      | Status |  Link |  Captions | Reviewed |  
 |---------------------------|--------|-------|-----------|----------|
-|  Windows 10/Jaws          | Done   | CT        |          |
+|  Windows 10/Jaws          | Done   | CT        |   Yes       |
 |  Windows 10/NVDA          | Done   | CT        |          |
-|  OSX/VoiceOver            | Done   | CT        |          |
+|  OSX/VoiceOver            | Done   | CT        |  Yes      |
 
 #### User experience of using Tables
 
