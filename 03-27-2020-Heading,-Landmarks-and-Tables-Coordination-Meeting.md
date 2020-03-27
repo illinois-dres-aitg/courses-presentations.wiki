@@ -20,3 +20,4 @@
 * YS: Move videos and transcripts to Illinois Media Space, make Jon and Christy blew co-owners > WIP
 * YS: Create wiki to upload caption file downloaded from ClassTransribe
 * YS: Follow up Lawrence about the reference processes of ClassTransribe/MediaSpace
+* YS: Update checkbox to add VoiceOver
