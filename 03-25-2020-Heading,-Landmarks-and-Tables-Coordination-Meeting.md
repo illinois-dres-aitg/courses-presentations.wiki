@@ -27,7 +27,7 @@
 * YS: Create wiki to upload caption file downloaded from ClassTransribe
 * YS: Follow up Lawrence about the reference processes of ClassTransribe/MediaSpace
 * YS: Update checkbox to add VoiceOver
-
+* YS: Organize box folder to delete unnecessary files
 
 
 
