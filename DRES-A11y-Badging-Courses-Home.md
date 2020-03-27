@@ -11,7 +11,7 @@
 |---------------------------|--------|-------|-------------|----------|
 |  Windows 10/Jaws          | Done   |[ClassTranscribe](https://classtranscribe.illinois.edu/video?courseNumber=DRESONLINE&id=a624aff7-7887-4e7e-b61f-56a98cdbd754)       | ClassTrans  |   Yes    |
 |  Windows 10/NVDA          | Done   |[ClassTranscribe](https://classtranscribe.illinois.edu/video?courseNumber=DRESONLINE&id=49b83bb8-c8b1-4cb2-aa51-5f4df5caf78c)       | ClassTrans  |          |
-|  OSX/VoiceOver            | Done   |[ClassTranscribe](https://classtranscribe.illinois.edu/video?courseNumber=DRESONLINE&id=691a1d5f-c083-465b-9628-c08a5a23e22a)      | ClassTrans  |  Yes     |
+|  OSX/VoiceOver            | Done   |[ClassTranscribe](https://classtranscribe.illinois.edu/video?courseNumber=DRESONLINE&id=691a1d5f-c083-465b-9628-c08a5a23e22a)      | Open caption is built into the .mp4 file. So it needs to be removed by downloading the orginal file from Camtasia.  |  Yes     |
 
 #### User experience of using Tables
 
