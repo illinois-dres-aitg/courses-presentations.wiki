@@ -8,8 +8,8 @@
 |  [Standards](https://aitg.disability.illinois.edu/courses/standards/)          | In process   |       |        |        |
 |  [Landmarks](https://aitg.disability.illinois.edu/courses/landmarks/)          | In process   |       |        |        |
 |  [Headings](https://aitg.disability.illinois.edu/courses/headings/)           | In process   |       |        |        |
-|  [Skip To Links]()      | In process   |       |        |        |
-|  [Tables]()            | In process   |       |        |        |
+|  [Skip To Links](https://aitg.disability.illinois.edu/courses/skip-links/)      | In process   |       |        |        |
+|  [Tables](https://aitg.disability.illinois.edu/courses/tables/)            | In process   |       |        |        |
 
 
 
