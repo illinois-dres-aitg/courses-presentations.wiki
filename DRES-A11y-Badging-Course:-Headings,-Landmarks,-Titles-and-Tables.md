@@ -3,6 +3,10 @@
 
 ### Course Lectures
 
+|     Title      | Status |  Link |  Captions   | Reviewed |  
+|---------------------------|--------|-------|-------------|----------|
+|  Standards          | In process   |       |        |   No    |
+
 ### User Experience Course Videos
 
 #### Screen Reader User experience of using Landmarks and Headings Videos
