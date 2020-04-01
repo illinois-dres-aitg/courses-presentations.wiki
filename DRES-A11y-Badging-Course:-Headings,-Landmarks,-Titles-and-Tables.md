@@ -12,6 +12,16 @@
 |  [Tables](https://aitg.disability.illinois.edu/courses/tables/)            | In process   |       |        |        |
 
 
+### Discussion, Quizes and Homework
+
+|     Title      | Status | Reviewed |  
+|----------------|--------|-------|
+|  Standards     | In process   |       |
+|  Landmarks     | In process   |       |
+|  Headings      | In process   |       |
+|  Skip To Links | In process   |       |
+|  Tables        | In process   |       |
+
 
 ### User Experience Course Videos
 
