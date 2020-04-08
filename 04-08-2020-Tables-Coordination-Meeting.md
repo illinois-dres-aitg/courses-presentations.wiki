@@ -23,7 +23,7 @@ https://ischool.illinois.edu/our-school/student-demographics
 1. What cell am I in
 
 ## Can we assume that students already watched the Landmark video?
->We can assume students watched the previous video. We can start from the point where browser & the demo page is opened.
+We can assume students watched the previous video. We can start from the point where browser & the demo page is opened.
 
 
 ## To dos
