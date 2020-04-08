@@ -16,10 +16,12 @@ https://ischool.illinois.edu/our-school/student-demographics
 <br>*Difficult to find a table with a caption and scope="col"
 
 ## Use of table demonstration basic steps
-1. Read the first header to understand the structure
-1. Read the second header to understand the structure
-1. Read the table data to figure out the contents, with a user story
-1. Read the caption to comprehend the context
+1. Navigating to tables, some SR have a list of tables feature or move to next table
+1. Getting table information (# of rows and columns, label)
+1. Navigating table cells and the information you get as you navigate
+1. Rereading the current cell
+1. What cell am I in
+
 
 ## To dos
 
