@@ -1,1 +1,2 @@
 * [03-25-2020 Heading, Landmarks and Tables Coordination Meeting](03-25-2020-Heading,-Landmarks-and-Tables-Coordination-Meeting)
+* [04-08-2020 Tables Coordination Meeting](https://github.com/illinois-dres-aitg/courses-presentations/wiki/04-08-2020-Tables-Coordination-Meeting)
