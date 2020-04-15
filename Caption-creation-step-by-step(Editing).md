@@ -41,3 +41,5 @@ The file format of ClassTranscribe is .vtt, while that of MediaSpace is .srt. Th
 * .mp4 file (from MediaSpace)
 * .tscproj file (from Camtasia)
 * .docx script file
+
+/Users/shimizuyohta/Desktop/wiki img/Screen Shot 2020-04-15 at 11.17.27 AM.png
