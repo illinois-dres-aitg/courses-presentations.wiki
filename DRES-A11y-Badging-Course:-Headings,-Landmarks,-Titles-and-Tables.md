@@ -5,7 +5,7 @@
 
 |     Title      | Status |  Link |  Captions   | Reviewed |  
 |---------------------------|--------|-------|-------------|----------|
-|  [Web and Universal Design](https://aitg.disability.illinois.edu/courses/standards/)          | In process   |       |        |        |
+|  [Web and Universal Design](https://aitg.disability.illinois.edu/courses/standards/)          | Draft   |       |        |        |
 |  [W3C Standards](https://aitg.disability.illinois.edu/courses/standards/)          | In process   |       |        |        |
 |  [Landmarks](https://aitg.disability.illinois.edu/courses/landmarks/)          | In process   |       |        |        |
 |  [Headings](https://aitg.disability.illinois.edu/courses/headings/)           | In process   |       |        |        |
