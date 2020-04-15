@@ -5,7 +5,7 @@
 
 |     Title      | Status |  Link |  Captions   | Reviewed |  
 |---------------------------|--------|-------|-------------|----------|
-|  [Web and Universal Design](https://aitg.disability.illinois.edu/courses/standards/)          | Draft   |       |        |        |
+|  [Web and Universal Design](https://aitg.disability.illinois.edu/courses/standards/)          | Draft   |  [Camtasia ZIP File](https://uofi.app.box.com/file/654105770436)     |        |        |
 |  [W3C Standards](https://aitg.disability.illinois.edu/courses/standards/)          | In process   |       |        |        |
 |  [Landmarks](https://aitg.disability.illinois.edu/courses/landmarks/)          | In process   |       |        |        |
 |  [Headings](https://aitg.disability.illinois.edu/courses/headings/)           | In process   |       |        |        |
