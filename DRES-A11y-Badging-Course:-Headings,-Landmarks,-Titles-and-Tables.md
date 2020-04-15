@@ -40,7 +40,7 @@
 |---------------------------|--------|-------|-----------|----------|
 |  Windows 10/Jaws          | Not started      |           |          |
 |  Windows 10/NVDA          | Not started      |           |          |
-|  OSX/VoiceOver            | Not started      |           |          |
+|  OSX/VoiceOver            | Draft     |  [Script](https://uofi.box.com/file/653709010042?utm_source=trans&utm_medium=email&utm_campaign=collab%2Bauto%20accept%20user)  [Video](https://uofi.app.box.com/files/email/jongund@illinois.edu/0/f/108053274137/1/f_640306468937?utm_source=trans&utm_medium=email&utm_campaign=download%2Bnotification%20folder%20link)         |          |
 
 
 
