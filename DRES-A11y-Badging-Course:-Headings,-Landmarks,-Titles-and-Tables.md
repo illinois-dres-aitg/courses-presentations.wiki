@@ -40,7 +40,7 @@
 |---------------------------|--------|-------|-----------|----------|
 |  Windows 10/Jaws          | Not started      |           |          |
 |  Windows 10/NVDA          | Not started      |           |          |
-|  OSX/VoiceOver            | Draft     |  [Script](https://uofi.app.box.com/folder/110542232775) / [Draft Video](https://uofi.app.box.com/folder/110542437421)         |          |
+|  OSX/VoiceOver            | Draft     |  [Script](https://uofi.app.box.com/folder/110542437421) / [Draft Video](https://uofi.app.box.com/folder/110542437421)         |          |
 
 
 
